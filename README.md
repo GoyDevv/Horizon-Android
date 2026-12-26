@@ -1,3 +1,12 @@
+> [!CAUTION]
+> **Horizon Android is archived and will never receive further updates.**
+>
+> Development has permanently moved to **[Diamond Launcher](https://github.com/LogosForgeStudios/Diamond-Launcher)** by LogosForge Studios. Please switch to Diamond Launcher for Minecraft: Java Edition 26.3 / 26.4 / 26.4.1, `.dmod` mods, DiamondHUB, shaders, performance improvements, and all future updates.
+>
+> - **Diamond Launcher Repo:** https://github.com/LogosForgeStudios/Diamond-Launcher
+> - **Download Latest Releases:** https://github.com/LogosForgeStudios/Diamond-Launcher/releases
+> - **Community Discord:** https://discord.gg/WpWHUzXDsR
+
 [![Sponsor GoyDevv](https://img.shields.io/badge/Sponsor-GoyDevv-%23EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/GoyDevv)
 
 <p align="center">
